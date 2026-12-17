@@ -1,3 +1,5 @@
-# devops-day1-lab
-stage
-commit and push
+# devops-day1-lab 
+# # Release Checklist
+- Review
+- Test
+- Approve
